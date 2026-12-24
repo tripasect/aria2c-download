@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "aria2-download",
+  "version": "1.0.0",
+  "description": "Send a link to the local dl command.",
+  "permissions": ["contextMenus", "nativeMessaging", "storage"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "aria2-download", "default_popup": "popup.html" },
+  "options_page": "options.html",
+  "icons": {
+    "16": "aria2c-download.png",
+    "48": "aria2c-download.png",
+    "128": "aria2c-download.png"
+  }
+}
